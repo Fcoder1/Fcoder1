@@ -1,8 +1,8 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Hi+there!+%F0%9F%91%8B;I'm+passionate+about+Edge+AI;Exploring+SAR+%26+Vision" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&pause=1000&color=D07070&center=true&vCenter=true&width=500&lines=Hi+there!+%F0%9F%91%8B;I'm+passionate+about+Edge+AI;Exploring+SAR+%26+Vision" alt="Typing SVG" />
   </a>
-  <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/Pixel%20GiFs/226127913-88de86d3-8437-45b9-a3b6-e746b47f655a.gif" width="100" alt="github copilot pixel gif"/>
+  <img src="./assets/coder.GIF" width="550" alt="github copilot pixel gif"/>
 </div>
 
 <br/>
@@ -35,5 +35,5 @@
 
 <div align="center">
   <br/>
-  <img src="https://profile-counter.glitch.me/Fcoder1/count.svg" alt="Visitor Count" />
+  <img src="https://komarev.com/ghpvc/?username=Fcoder1&style=flat-square&color=blue" alt="Visitor Count" />
 </div>
